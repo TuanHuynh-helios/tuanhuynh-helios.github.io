@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Huynh Quoc Tuan | Data Engineering portfolio</title>
+<meta name="claude:search" content="One-page personal portfolio of a database developer moving into data engineering. It follows his CV order: competencies, summary, work history by project, skills, then a personal data platform project with an animated pipeline and a Power BI dashboard picture, and an animated contact footer. White page with a red accent, serif headings and cards, built for phones. Similar to a resume website or developer portfolio.">
+<meta name="description" content="Huynh Quoc Tuan: Database Developer with 5+ years of SQL Server, moving into Data Engineering with Python, dbt, Airflow and Power BI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#eef2f4);--mute:light-dark(#555b61,#a9b6bd);--red:light-dark(#e3120b,#ff5a4f);--slate:light-dark(#2e6f8e,#7fb6d1);--panel:light-dark(#e3ecf0,#182730);--line:light-dark(#d5dde2,#2a3a44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--slate);text-underline-offset:3px}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.1;margin:0}
+h1{font-size:clamp(34px,7vw,52px)}
+h2{font-size:clamp(26px,4.5vw,36px);margin-bottom:18px}
+h3{font-size:20px;line-height:1.25}
+h4{font-size:15px;margin:16px 0 6px}
+p{margin:0 0 10px}ul{margin:0;padding-left:20px}li{margin:4px 0}
+code{font-size:.9em;background:var(--panel);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.in{max-width:1080px;margin:0 auto;padding:0 18px}
+.tab{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:13px;padding:4px 10px;margin-bottom:16px}
+/* hero */
+.hero{padding:34px 0 30px;border-bottom:1px solid var(--line)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 36px;align-items:center}
+.pic{position:relative;width:150px;height:150px}
+.pic img{position:relative;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 20%;border:4px solid var(--bg)}
+.pic::before{content:"";position:absolute;inset:-6px;border-radius:50%;background:conic-gradient(var(--red),var(--slate),var(--red));animation:spin 6s linear infinite}
+.role{font-size:clamp(18px,3vw,22px);color:var(--slate);font-weight:600;margin:10px 0 8px}
+.pitch{max-width:58ch;color:var(--mute)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:8px;border:2px solid var(--ink);color:var(--ink);font-weight:600;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px #0002}
+.btn.main{background:var(--red);border-color:var(--red);color:#fff}
+.mail{font-size:14px;color:var(--mute);margin-top:10px}
+/* figures */
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
+.figs div{background:var(--bg);padding:16px 18px}
+.figs b{display:block;font:700 clamp(24px,4vw,32px)/1.1 "Source Serif 4",serif;color:var(--red)}
+.figs span{font-size:14px;color:var(--mute)}
+/* nav */
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .in{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-top:8px;padding-bottom:8px}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;padding:8px 14px;border-radius:20px;background:var(--panel);transition:background .2s,color .2s}
+nav a.cur{background:var(--red);color:#fff}
+section{padding:40px 0;border-bottom:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
+.chips li{margin:0;background:var(--panel);border-radius:20px;padding:6px 14px;font-size:15px;font-weight:500}
+.sum li{margin:10px 0}
+/* jobs */
+.job{border-top:4px solid var(--ink);padding-top:16px;margin-top:28px}
+.job:first-of-type{margin-top:0}
+.job .d{color:var(--red);font-weight:700;font-size:15px;margin:6px 0 8px}
+.meta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;font-size:15px;margin:0 0 10px}
+.meta dt{font-weight:600}.meta dd{margin:0;color:var(--mute)}
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:8px 0}
+.proj li{margin:0;background:var(--panel);border-radius:10px;padding:12px 14px;font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;margin-top:10px}
+summary{cursor:pointer;font-weight:600;padding:12px 14px;min-height:44px}
+summary:focus-visible,a:focus-visible{outline:3px solid var(--slate);outline-offset:2px}
+details>div{padding:0 14px 12px}
+details h4:first-child{margin-top:0}
+.tech{font-size:15px;color:var(--mute)}
+/* skills */
+.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.sk div{background:var(--panel);border-radius:10px;padding:14px 16px}
+.sk b{display:block;margin-bottom:2px}
+/* project band */
+.dark{background:light-dark(#10191e,#0a1216);color:#eef2f4}
+.dark a{color:#8fd0ee}.dark code{background:#ffffff1f}
+.lead{font-size:18px;max-width:68ch;color:#c9d6dc}
+.flow{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;list-style:none;padding:0;margin:22px 0}
+.flow li{position:relative;margin:0;background:#ffffff12;padding:16px 12px 12px;font-size:14px;color:#c9d6dc;overflow:hidden}
+.flow li::before{content:"";position:absolute;left:0;top:0;height:4px;width:100%;background:linear-gradient(90deg,#ff5a4f 0 30%,#ffffff26 30%);background-size:300% 100%;animation:pulse 2.5s linear infinite;animation-delay:calc(var(--i)*.5s)}
+.flow b{display:block;color:#fff;font-size:16px;margin-bottom:4px}
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:18px 0}
+.kpi div{border-left:3px solid #ff5a4f;padding:2px 12px;color:#c9d6dc;font-size:14px}
+.kpi b{display:block;font:700 28px/1.1 "Source Serif 4",serif;color:#fff}
+figure{margin:20px 0}figure img{display:block;width:100%;height:auto;border-radius:8px;background:#fff}
+figcaption{font-size:13px;color:#a9b6bd;margin-top:6px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 36px}
+.dark h4{color:#fff;font-size:16px}.dark li{color:#d7e1e6}
+/* contact footer */
+footer{position:relative;overflow:hidden;color:#fff;text-align:center;padding:56px 0 40px;background:linear-gradient(120deg,#e3120b,#9b1d5a,#2e6f8e,#e3120b);background-size:300% 300%;animation:flowbg 12s ease infinite}
+footer h2{font-size:clamp(28px,6vw,44px);margin-bottom:10px}
+footer p{color:#ffffffd9;max-width:46ch;margin:0 auto 22px}
+.env{display:inline-block;font-size:44px;line-height:1;margin-bottom:10px;animation:bob 2.4s ease-in-out infinite}
+.env svg{width:56px;height:56px}
+.big{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:30px;background:#fff;color:#121212;font-weight:700;font-size:17px;text-decoration:none;box-shadow:0 0 0 0 #ffffff99;animation:ring 2.2s ease-out infinite;transition:transform .2s;overflow-wrap:anywhere}
+.big:hover{transform:scale(1.04)}
+.links{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-weight:600}
+.links a{color:#fff}
+footer small{display:block;margin-top:26px;color:#ffffffb3}
+/* motion */
+@keyframes spin{to{transform:rotate(1turn)}}
+@keyframes pulse{from{background-position:100% 0}to{background-position:-50% 0}}
+@keyframes flowbg{50%{background-position:100% 50%}}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-6deg)}}
+@keyframes ring{70%{box-shadow:0 0 0 16px #fff0}100%{box-shadow:0 0 0 0 #fff0}}
+@keyframes up{from{opacity:0;transform:translateY(18px)}}
+.hero .in>div>*{animation:up .7s both}.hero .in>div>*:nth-child(2){animation-delay:.1s}.hero .in>div>*:nth-child(3){animation-delay:.2s}.hero .in>div>*:nth-child(4){animation-delay:.3s}.hero .in>div>*:nth-child(5){animation-delay:.4s}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.js .rv.on{opacity:1;transform:none}
+@media(max-width:760px){
+.hero .in{grid-template-columns:minmax(0,1fr)}.pic{order:-1;width:110px;height:110px}
+.figs,.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}
+.proj,.sk,.cols{grid-template-columns:minmax(0,1fr)}
+.flow{grid-template-columns:minmax(0,1fr)}
+.btn{flex:1 1 auto}
+section{padding:30px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+@media print{nav{display:none}details{border:0}footer{background:none;color:#000}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="hero"><div class="in">
+<div>
+<span class="tab">Portfolio</span>
+<h1>HUYNH QUOC TUAN</h1>
+<p class="role">Database Developer transitioning to Data Engineering</p>
+<p class="pitch">5+ years of SQL Server for high-volume systems, now building tested data pipelines with Python, dbt and Airflow.</p>
+<div class="btns">
+<a class="btn main" href="#contact">Contact me</a>
+<a class="btn" href="https://www.linkedin.com/in/HeliosHuynh">LinkedIn</a>
+<a class="btn" href="https://github.com/AdventureWorks-Analytics-Platform/AdventureWorks-Analytics-Platform">GitHub</a>
+</div>
+<p class="mail">tuanhuynh.jak@gmail.com · www.linkedin.com/in/HeliosHuynh</p>
+</div>
+<div class="pic"><img src="assets/photo.jpg" alt="Photo of Huynh Quoc Tuan"></div>
+</div></header>
+
+ <nav aria-label="Sections"><div class="in">
+<a href="#competencies">Competencies</a><a href="#summary">Summary</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#project">Project</a><a href="#contact">Contact</a>
+</div></nav>
+
+<main>
+
+<section id="competencies"><div class="in">
+<h2 class="rv">Core Competencies</h2>
+<ul class="chips rv">
+<li>SQL Server Development</li><li>Database Design &amp; Impact Analysis</li><li>Cross-functional Collaboration</li><li>Production Support &amp; Query Optimization</li>
+<li>Python / ETL Development</li><li>Data Transformation &amp; Validation</li><li>Batch Processing</li><li>Data Modeling</li>
+</ul>
+</div></section>
+
+<section id="summary"><div class="in">
+<h2 class="rv">Professional Summary</h2>
+<ul class="sum rv">
+<li>Database Developer with <b>over 5 years of experience</b> designing, developing, and maintaining SQL Server solutions for high-volume systems, with hands-on experience in <b>database design, development, data migration, data modeling &amp; production support</b> throughout the software development lifecycle.</li>
+<li>Experienced in <b>translating business requirements</b> into reliable and maintainable data solutions while contributing to enterprise initiatives such as <b>Scale-Out Database, Unify Customer Settings, and Data Archiving</b>.</li>
+<li>Currently <b>transitioning into Data Engineering</b> by building Python-based ETL projects involving data ingestion, validation, transformation, logging, batch processing &amp; file automation. Passionate about developing <b>scalable data pipelines and modern data platforms</b> using Python and Cloud Technologies.</li>
+</ul>
+
+</div></section>
+
+<section id="experience"><div class="in">
+<h2 class="rv">Professional Experience</h2>
+
+<article class="job rv">
+<h3>NEXCEL SOLUTION - Database Developer - Core Customer Platform</h3>
+<p class="d">Nov 2022 – Present</p>
+<dl class="meta"><dt>Team Size</dt><dd>10 members — BA, PO, Database Developer, Frontend &amp; Backend, DevOps, 2 QC, QA</dd><dt>Customer Country</dt><dd>US, Hong Kong, Malaysia, Thailand, Taiwan...</dd></dl>
+<p><b>Role Overview:</b> Database Developer responsible for SQL Server database development and production support across enterprise customer platforms, covering database design, development, impact analysis, performance optimization, deployment, testing, and data validation.</p>
+<h4>Project Description</h4>
+<ul class="proj">
+<li><b>Core Customer Platform:</b> Enterprise customer management platform serving multiple markets. The platform serves as a core customer data source for other systems and supports customer-related operations across the enterprise.</li>
+<li><b>Scale-Out Database:</b> Database modernization initiative focused on improving database scalability and supporting high-volume transaction processing, while reducing dependency on a shared customer database across multiple sites and dependent systems.</li>
+<li><b>Unify Customer Settings:</b> Database modernization initiative focused on simplifying customer configuration management by consolidating redundant settings, removing obsolete columns, and refactoring legacy database logic.</li>
+<li><b>Payment Configuration:</b> Payment-related configuration and account registration functionality within the enterprise application, supporting business configuration across different markets.</li>
+</ul>
+<details><summary>Responsibilities (4 projects, 30 items)</summary><div>
+<h4>Core Customer Platform</h4>
+<ul>
+<li>Designed and developed SQL Server database objects supporting the Core Customer Platform.</li>
+<li>Analyzed business requirements and evaluated database impacts across related systems.</li>
+<li>Performed impact analysis across stored procedures, functions, tables, views, triggers, jobs, and related databases.</li>
+<li>Collaborated with PO and BA to clarify business rules and translate requirements into database solutions.</li>
+<li>Investigated production issues by analyzing application behavior, business scenarios, and database data.</li>
+<li>Validated data consistency across related systems and databases.</li>
+<li>Supported development, testing, deployment, and post-release validation.</li>
+</ul>
+<h4>Scale-Out Database</h4>
+<ul>
+<li>Analyzed the existing database architecture and dependencies across customer-related databases to support high-volume transaction processing.</li>
+<li>Designed and implemented database changes supporting the Scale-Out architecture and new database structure.</li>
+<li>Performed data migration and validated data integrity across the existing and new database structures.</li>
+<li>Performed impact analysis across dependent stored procedures, functions, tables, views, triggers &amp; jobs.</li>
+<li>Prepared deployment scripts and supported production release readiness.</li>
+<li>Performed local testing, SIT, UAT, and post-release data validation.</li>
+<li>Coordinated with Backend, Frontend, DevOps, QC, and QA teams throughout implementation and production rollout.</li>
+</ul>
+<h4>Unify Customer Settings</h4>
+<ul>
+<li>Analyzed existing customer configuration structures and related business logic.</li>
+<li>Identified redundant configuration data, obsolete columns, and legacy database logic.</li>
+<li>Refactored database structures and related logic to simplify customer settings management.</li>
+<li>Evaluated the impact of database changes across dependent systems and database objects.</li>
+<li>Worked with PO and BA to clarify business rules and expected system behavior.</li>
+<li>Validated data before and after structural changes.</li>
+<li>Prepared deployment scripts and supported SIT, UAT, and production implementation.</li>
+<li>Coordinated with development and QA teams to validate system behavior after changes.</li>
+</ul>
+<h4>Payment Configuration</h4>
+<ul>
+<li>Analyzed business requirements related to payment configuration and account registration.</li>
+<li>Evaluated database impacts of configuration changes.</li>
+<li>Designed and developed SQL Server database objects supporting payment configuration.</li>
+<li>Collaborated with PO and BA to clarify business rules and requirements.</li>
+<li>Coordinated with Backend, Frontend, QC, and QA teams during implementation and testing.</li>
+<li>Prepared database deployment scripts and validated release readiness.</li>
+<li>Supported SIT, UAT, production deployment, and post-release validation.</li>
+<li>Investigated production issues and validated data and system behavior.</li>
+</ul>
+</div></details>
+</article>
+
+<article class="job rv">
+<h3>NEXCEL SOLUTION - Database Developer - Data Archiving</h3>
+<p class="d">Nov 2022 – Present</p>
+<dl class="meta"><dt>Team Size</dt><dd>5 members — BA, PO, Database Developer, DevOps, QA</dd><dt>Customer Country</dt><dd>Internal Backend</dd></dl>
+<p><b>Project Description:</b> Internal backend initiative for managing inactive and historical business data, supporting long-term data lifecycle management and database maintenance.</p>
+<details><summary>Responsibilities (8 items)</summary><div><ul>
+<li>Analyzed data lifecycle requirements and identified data suitable for archiving.</li>
+<li>Analyzed dependencies between related tables and database objects before archiving.</li>
+<li>Designed and implemented SQL Server database archiving solutions.</li>
+<li>Developed SQL scripts and processes supporting data archiving.</li>
+<li>Validated data integrity and consistency before and after archiving.</li>
+<li>Coordinated with BA, PO, DevOps, and QA teams throughout implementation and testing.</li>
+<li>Supported deployment and post-deployment validation.</li>
+<li>Investigated and resolved data-related issues during testing and production operation.</li>
+</ul></div></details>
+<h4>Technologies &amp; Recognition</h4>
+<ul class="tech">
+<li>Microsoft SQL Server 2019, T-SQL, SQL Server Management Studio (SSMS), Git, GitHub, Visual Studio Code, GitHub Copilot</li>
+<li>Database Design, Database Impact Analysis, Query Optimization, Data Validation, Production Support, Deployment &amp; Release Management</li>
+<li>Data Archiving, Data Lifecycle Management, Data Validation, Database Impact Analysis</li>
+<li><b>Employee of the Quarter (2024)</b> for outstanding contributions to database modernization initiatives.</li>
+</ul>
+</article>
+
+<article class="job rv">
+<h3>ETON — Logistics / Distribution Reporting &amp; KPI Dashboard</h3>
+<p class="d">May 2021 – Nov 2022</p>
+<dl class="meta"><dt>Team Size</dt><dd>4 members — QC, BA, Database Developer, Frontend Developer</dd><dt>Customer Country</dt><dd>Vietnam — Vinsmart...</dd></dl>
+<p><b>Project Description:</b> Developed and maintained SQL Server databases supporting Logistics and WMS operations, including operational reporting, KPI dashboards, data analysis, and database performance optimization.</p>
+<details><summary>Responsibilities (8 items)</summary><div><ul>
+<li>Worked with BA and business stakeholders to understand reporting requirements.</li>
+<li>Developed SQL queries and datasets supporting operational reports.</li>
+<li>Built and maintained SQL datasets supporting KPI dashboards.</li>
+<li>Validated business data and reporting results.</li>
+<li>Optimized SQL queries to improve reporting performance.</li>
+<li>Supported User Acceptance Testing (UAT) and production issue investigation.</li>
+<li>Worked with Finance, Operations, and Business teams to clarify reporting requirements and KPI metrics.</li>
+<li>Investigated reporting issues and validated data corrections.</li>
+</ul></div></details>
+<h4>Technologies</h4>
+<p class="tech">SQL Server, T-SQL, SQL Server Management Studio (SSMS), Grafana, SQL Reporting, KPI Dashboard</p>
+</article>
+
+<article class="job rv">
+<h3>SOUTH TELECOM — BA — Enterprise Application Implementation</h3>
+<p class="d">Aug 2020 – Apr 2021</p>
+<dl class="meta"><dt>Team Size</dt><dd>4 members — BA, PO, 2 Developers</dd><dt>Customer Country</dt><dd>Vietnam — Hoan My Hospital, Hafele, Bamboo Airways...</dd></dl>
+<p><b>Project Description:</b> Enterprise software implementation support business process analysis, requirement documentation, functional specification, and coordination between business and technical teams.</p>
+<details><summary>Responsibilities (8 items)</summary><div><ul>
+<li>Gathered and analyzed business requirements from stakeholders.</li>
+<li>Analyzed business processes and identified system requirements.</li>
+<li>Prepared functional specifications and business process documentation.</li>
+<li>Created data mapping documentation for development teams.</li>
+<li>Clarified requirements with developers during implementation.</li>
+<li>Coordinated with development teams throughout implementation.</li>
+<li>Supported User Acceptance Testing (UAT) and requirement validation.</li>
+<li>Assisted in analyzing issues and coordinating with relevant teams.</li>
+</ul></div></details>
+<h4>Technologies</h4>
+<p class="tech">SQL, Data Mapping, Functional Specification, Business Process Documentation, User Acceptance Testing (UAT)</p>
+</article>
+
+<article class="job rv">
+<h3>HQSOFT / HARAVAN — DMS &amp; CRM Application Support</h3>
+<p class="d">Jun 2018 – Jul 2020</p>
+<dl class="meta"><dt>Team Size</dt><dd>6 members — PO, BA, Database Developer, Developer, QC</dd><dt>Customer Country</dt><dd>Vietnam — Kido Foods, Vedan, The Pizza Company...</dd></dl>
+<p><b>Project Description:</b> Application Management and Production Support for enterprise <b>DMS and CRM</b> systems, supporting end users, production operations, and issue resolution.</p>
+<details><summary>Responsibilities (7 items)</summary><div><ul>
+<li>Supported enterprise DMS and CRM applications in production environments.</li>
+<li>Gathered information from end users to understand reported issues.</li>
+<li>Analyzed application and database-related problems.</li>
+<li>Investigated business scenarios behind production incidents.</li>
+<li>Coordinated with development teams to investigate and resolve issues.</li>
+<li>Validated bug fixes and system enhancements.</li>
+<li>Supported end users during production incidents and daily system operations.</li>
+</ul></div></details>
+<h4>Technologies</h4>
+<p class="tech">DMS, CRM, SQL, Database Troubleshooting, Production Support</p>
+</article>
+</div></section>
+
+<section id="skills"><div class="in">
+<h2 class="rv">Technical Skills Summary</h2>
+<div class="sk">
+<div class="rv"><b>Database</b>Microsoft SQL Server, T-SQL</div>
+<div class="rv"><b>Performance &amp; Optimization</b>Query Optimization, Execution Plan Analysis, Index Optimization, Statistics Analysis, Data Integrity</div>
+<div class="rv"><b>Software Development Lifecycle</b>Requirement Analysis, Database Impact Analysis, Deployment Planning, Rollback Strategy, Release Management, Production Support</div>
+<div class="rv"><b>Monitoring &amp; Reporting</b>Production Monitoring, Performance Monitoring, Incident Troubleshooting, SQL Reporting, Grafana, KPI Dashboard</div>
+<div class="rv"><b>Data Engineering</b>ETL Development, Data Transformation, Data Validation, Batch Processing, File Processing (CSV, JSON, Excel), Logging, Data Quality, Automation</div>
+<div class="rv"><b>Tools</b>SQL Server Management Studio (SSMS), Git, GitHub, Visual Studio Code, GitHub Copilot</div>
+<div class="rv"><b>Currently Learning</b>Python, Azure, Cloud Data Engineering, High Availability &amp; Disaster Recovery...</div>
+<div class="rv"><b>Education</b>Cao Thang Technical College - Information Technology · 2014 – 2017</div>
+<div class="rv"><b>Awards</b>NEXCEL SOLUTION - Employee of the Quarter · 2024</div>
+<div class="rv"><b>Certifications</b><a href="https://www.udemy.com/certificate/UC-71c23981-a2c7-44e7-a0c0-01e2dc877fac/">SQL Server Performance Tuning</a><br><a href="https://www.udemy.com/certificate/UC-c8751894-4b00-48c2-9fb6-09d8de6bad1f/">SQL Server Performance Tuning Part II</a></div>
+</div>
+</div></section>
+
+<section id="project" class="dark"><div class="in">
+<span class="tab">Latest · Dec 2026</span>
+<h2 class="rv">Personal Project – AdventureWorks Analytics Platform</h2>
+<p class="lead rv"><b>Project Overview:</b> A data platform that collects sales, customer, production and purchasing data from SQL Server (AdventureWorks2012), cleans and tests it, and serves a five-page Power BI report. It runs by itself every morning at 09:00 with Apache Airflow.</p>
+
+<h4>Architecture (Medallion: each layer is built only from the one below it)</h4>
+<ol class="flow rv">
+<li style="--i:0"><b>SQL Server</b>AdventureWorks2012, 17 source tables</li>
+<li style="--i:1"><b>Bronze · Python</b>17 raw tables with load details, plus audit, checkpoint and rejected-row records</li>
+<li style="--i:2"><b>Silver · dbt</b>13 clean tables, plus a 90-day history of changed Bronze rows (dbt snapshots)</li>
+<li style="--i:3"><b>Gold · dbt</b>7 dimensions, 4 facts, <code>customer_rfm</code> (segments), <code>customer_cohort</code> (retention)</li>
+<li style="--i:4"><b>Power BI</b>5 pages: Sales Performance, Customers, Inventory &amp; Production, Category &amp; Channel, Purchasing</li>
+</ol>
+
+<div class="kpi rv">
+<div><b>$109.85M</b>revenue (sample data)</div>
+<div><b data-n="31465">31,465</b>orders</div>
+<div><b data-n="86" data-s="%">86%</b>of revenue from bikes</div>
+<div><b data-n="73" data-s="%">73%</b>from resellers</div>
+</div>
+
+<figure class="rv">
+<img src="assets/sales-performance-dashboard.png" alt="Power BI Sales Performance dashboard: total revenue $109.85M, orders, average order value, revenue by salesperson, by month, top 10 products, orders by territory and top 20 customers by revenue with store names." loading="lazy">
+<figcaption>Power BI · Sales Performance page (Dec 2026, with store names). The source has 31,465 orders; the report card shows one more (31.466K) because of a hand-typed row in the report model.</figcaption>
+</figure>
+
+<div class="cols">
+<div class="rv">
+<h4>Key Engineering Practices</h4>
+<ul>
+<li>Loads new data into staging and swaps it in only when it is valid; by default one rejected row stops that table's load.</li>
+<li>Builds Gold in a spare schema (<code>gold_a</code> / <code>gold_b</code>); the report's views switch to it in one transaction only after every test passes, and one previous version is kept.</li>
+<li>Single-writer lock so only one run writes at a time; every run leaves an audit record; records older than 90 days are cleaned up.</li>
+<li>Each layer is its own Airflow task: a failed layer is retried after 20 minutes and a second failure sends an email alert (Healthchecks.io). Two independent checks, <code>validate_silver</code> and <code>validate_sales_kpis</code>, run in parallel after Gold.</li>
+<li>Cut a full run from 578 to 241 seconds on the same PC.</li>
+<li>Latest feature (Dec 2026): store names for reseller customers, with a new source table (17 Bronze tables), a uniqueness test for duplicate store names, and 32 of 32 test cases passed on the real warehouse; revenue and order totals unchanged.</li>
+</ul>
+</div>
+<div class="rv">
+<h4>Data Warehouse Model</h4>
+<ul>
+<li>Star schema with <code>fact_sales</code> at the sales-order-detail grain, plus <code>fact_inventory</code>, <code>fact_production</code> and <code>fact_purchasing</code>, around 7 dimensions (incl. Date, Customer, Product, Territory, Salesperson, Location).</li>
+<li><code>customer_rfm</code>: RFM scores 1–5, segment and historical CLV per customer. <code>customer_cohort</code>: new and returning customers by first-order month, for retention.</li>
+</ul>
+<h4>Technology Stack</h4>
+<ul>
+<li>Python 3.11 · Pandas · NumPy · SQLAlchemy 2.0 · pyodbc · psycopg2 · Pydantic Settings</li>
+<li>SQL Server · PostgreSQL 15 · Docker Compose · dbt Core 1.11 · Apache Airflow 3.4 · Power BI</li>
+<li>Pytest · Black · Flake8 · MyPy · GitHub Actions · GitHub Pages · Healthchecks.io · GitHub Copilot</li>
+</ul>
+<h4>Testing &amp; Reliability</h4>
+<ul>
+<li>Unit, contract and integration tests covering ingestion, transformation, validation, recovery, warehouse constraints and publication.</li>
+<li>190 offline pytest tests and 51 PostgreSQL tests passed in CI (Dec 2026); 96 dbt data tests and 1 unit test run inside every pipeline run and stop it before Gold goes live; 9 tests for the Airflow DAG.</li>
+</ul>
+</div>
+</div>
+
+<p class="rv" style="margin-top:18px"><b>Project Status:</b> Bronze, Silver and Gold run end to end on a daily Airflow schedule, with dbt-built and tested Silver and Gold, row history, versioned Gold publication and a five-page Power BI report.</p>
+<p><b>Repository:</b> <a href="https://github.com/AdventureWorks-Analytics-Platform/AdventureWorks-Analytics-Platform/blob/main/README.md">GitHub README</a> · <a href="https://adventureworks-analytics-platform.github.io/AdventureWorks-Analytics-Platform/">Interactive architecture diagram</a> · <a href="https://adventureworks-analytics-platform.github.io/AdventureWorks-Analytics-Platform/dbt/">Data catalogue</a></p>
+</div></section>
+
+
+
+
+
+</main>
+
+<footer id="contact"><div class="in">
+<div class="env" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+<h2>Let's build data pipelines together</h2>
+<p>Open to Data Engineer and Database Developer roles. Write to me and I will reply soon.</p>
+<a class="big" href="mailto:tuanhuynh.jak@gmail.com">tuanhuynh.jak@gmail.com</a>
+<div class="links"><a href="https://www.linkedin.com/in/HeliosHuynh">www.linkedin.com/in/HeliosHuynh</a><a href="https://github.com/AdventureWorks-Analytics-Platform/AdventureWorks-Analytics-Platform">GitHub</a></div>
+<small>© Huynh Quoc Tuan</small>
+</div></footer>
+
+<script>{
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// count-up figures
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const counter=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;counter.unobserve(e.target);const b=e.target,n=+b.dataset.n,s=b.dataset.s||'',t0=performance.now(),big=n>=1000;
+ const step=t=>{const k=Math.min(1,(t-t0)/1200),v=Math.round(n*(1-(1-k)**3));b.textContent=(big?v.toLocaleString('en-US'):v)+s;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.6});
+if(!still)document.querySelectorAll('[data-n]').forEach(b=>counter.observe(b));
+// highlight current section in nav
+const links=[...document.querySelectorAll('nav a')];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('cur',a.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+['competencies','summary','experience','skills','project','contact'].forEach(id=>spy.observe(document.getElementById(id)));
+}</script>
+</body>
+</html>
